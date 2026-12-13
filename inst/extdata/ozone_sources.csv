@@ -1,0 +1,6 @@
+year,EPA_source,size,sha256
+2005,https://aqs.epa.gov/aqsweb/airdata/hourly_44201_2005.zip,62059652,71a70859e5276c248ca90c64b615c3fe4ba9233c4f3c14a6dd35ee7e958ae457
+2006,https://aqs.epa.gov/aqsweb/airdata/hourly_44201_2006.zip,62781158,2133b074b0f257989dccbd532ad0e352a6d31cf739ad2433b6a7140f29cbcf3e
+2007,https://aqs.epa.gov/aqsweb/airdata/hourly_44201_2007.zip,63959131,86e28ee8b9191eea86646eade91d871b4dc217df420d9098c06596d5db936240
+2008,https://aqs.epa.gov/aqsweb/airdata/hourly_44201_2008.zip,64146437,0d35ac15df031f271c52a561223667a02600c6f440f68151d6f66505682bdb55
+2009,https://aqs.epa.gov/aqsweb/airdata/hourly_44201_2009.zip,65030949,b619ad30ec72106d74937fbe60ca0e76ac27a86e4aefe31380f40303305115d4

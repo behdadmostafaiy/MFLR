@@ -1,0 +1,16 @@
+Package: spectralMFLR
+Type: Package
+Title: Spectral Regularization in Multiple Functional Linear Regression
+Version: 0.1.1
+Authors@R: person("Behdad", "Mostafaiy", role = c("aut", "cre"),
+                  email = "behdad.mostafaiy@gmail.com")
+Description: Fits scalar responses to multiple functional predictors using
+    squared Frobenius, unsquared Frobenius, or matrix elastic net regularization
+    of a shared coefficient space. Includes prediction, validation of kernel
+    and penalty choices, coefficient shape summaries, and inference for a
+    prespecified integrated coefficient contrast.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: stats
+NeedsCompilation: no

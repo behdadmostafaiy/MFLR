@@ -1,0 +1,25 @@
+Acetone (acetone.rds)
+Andrey Ziyatdinov and Jordi Fonollosa. Gas sensor array under flow modulation.
+UCI Machine Learning Repository. https://doi.org/10.24432/C5BG7G
+Original dataset: https://archive.ics.uci.edu/dataset/308/gas+sensor+array+under+flow+modulation
+License: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+The adapted data in acetone.rds retain this license. This release averages each consecutive
+block of 100 of the 7,500 raw measurements for each sensor and exposure, retains the
+acetone concentration as response, orders the exposures by experiment, and adds a
+batch split. Changes are those of the present study, not of the source data authors.
+Related description: Ziyatdinov et al. (2015), Data set from gas sensor array under
+flow modulation, Data in Brief. https://doi.org/10.1016/j.dib.2015.02.016
+
+Sacramento (ozone.rds)
+Source: U.S. Environmental Protection Agency, Air Quality System (AQS) / AirData,
+hourly ozone (parameter 44201), years 2005-2009. National source archive URLs and
+SHA-256 hashes appear in ozone_sources.csv. Ambient monitoring measurements in AQS
+are public domain. EPA's statement is available at:
+https://www.epa.gov/outdoor-air-quality-data/do-i-need-request-permission-use-monitoring-data-and-graphics-airdata
+The study selected five Sacramento County sites, converted parts per million to ppb,
+excluded qualified or nonfinite measurements, and formed a complete-case summer
+analysis dataset. Predictors use the previous day's 15 hours starting 06:00-20:00
+(local standard time). The response is the next afternoon's mean of seven hourly
+measurements starting 12:00-18:00 at Del Paso Manor. This is not an EPA AQI measure.
+
+The software license covers the code. It does not replace these data terms.
